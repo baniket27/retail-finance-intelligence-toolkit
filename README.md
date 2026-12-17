@@ -50,7 +50,7 @@ Chain: revenue 9,700, EBITDA 1,222.5 (12.6% margin). Seven stores are healthy; t
 
 Combined, the three stores move from EBITDA of about -152 to about +161 if all levers are delivered.
 
-**ZBB (90% envelope):** last year's controllable spend is 1,690. A traditional "last year + 5%" budget would fund 1,774.5. The zero-based budget funds 1,516.5, with 9 packages below the cut line, all of them legacy spend (above the driver-based level) at Thane Mall (3), Nagpur Mall (3), Surat Mall (2) and SG Highway (1). Healthy stores keep their full budget. At an 80% envelope, 30 packages fall below the cut line and the cut line moves up. The incremental budget funds the same stores at last year's level plus 5% regardless of need.
+**ZBB (90% envelope):** last year's controllable spend is 1,690. A traditional "last year + 5%" budget would fund 1,774.5. The zero-based budget funds 1,516.5, with 9 packages below the cut line, all of them legacy spend (above the driver-based level) at Thane Mall (3), Nagpur Mall (3), Surat Mall (2) and SG Highway (1). Six of the seven healthy stores keep their full budget; SG Highway loses one small legacy package. At an 80% envelope, 30 packages fall below the cut line and the cut line moves up. The incremental budget funds the same stores at last year's level plus 5% regardless of need.
 
 **CAPEX:** with a 500 budget, four projects are approved (Phoenix Mall, Andheri High Street, Indiranagar, Banjara Hills; 460 total, NPV about 103). Three proposals are held (Thane, Nagpur, Surat) until their economics are fixed, and three are rejected on negative NPV (Pune Central, Delhi CP, SG Highway).
 
