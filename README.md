@@ -2,9 +2,9 @@
 
 **Download:** [Retail-Finance-Intelligence-Toolkit.xlsx](Retail-Finance-Intelligence-Toolkit.xlsx)
 
-An Excel toolkit that turns store-level financials into management decisions for multi-store retail chains (5-50 stores): which stores make money, which are over-rented, where to cut cost, and where the next rupee of CAPEX should go.
+An Excel toolkit for **zero-based budgeting (ZBB)** and store profitability in multi-store retail (5-50 stores). It rebuilds each store's controllable costs from drivers, ranks funding packages by benefit per rupee, and shows what gets cut when the budget is tighter than last year, alongside store profitability, unit economics and CAPEX allocation.
 
-> **All data is synthetic.** The 10 stores are fictional and invented for this project. No real company's confidential or identifiable data is used. Benchmarks are illustrative assumptions, not industry standards.
+*Demo dataset: 10 fictional stores (synthetic); no real company data. Benchmarks are illustrative.*
 
 ## The problem
 A retailer with 20 stores usually cannot answer quickly:
@@ -22,13 +22,16 @@ A retailer with 20 stores usually cannot answer quickly:
 | Data | Synthetic FY26 inputs: revenue, COGS, rent, salaries, utilities, other opex, area |
 | Assumptions | Every threshold and benchmark in one place |
 | Calcs | Gross margin, EBITDA, rent/revenue, sales/sq. ft., break-even, margin of safety, flags |
-| ZBB | Zero-based rebuild of controllable costs from drivers; rent renegotiation gap |
+| ZBB Packages | Each store's cost lines split into minimum / standard / legacy packages, ranked by benefit per rupee and funded to a budget envelope (dropdown); shows the cut line |
+| ZBB vs Incremental | Traditional "last year + 5%" budget vs the zero-based funded budget, per store, with a chart |
+| ZBB | Driver-based rebuild of controllable costs and the rent renegotiation gap (feeds the packages) |
 | CAPEX | NPV, payback, profitability index; budget-constrained approve / defer / hold |
 
 ## Method
 - **Status rule:** four flags per store: EBITDA margin < 10%, rent/revenue > 18%, sales/sq. ft. < INR 20,000, revenue growth < 0%. Three or more flags = Corrective action, 1-2 = Watch, none = Healthy.
 - **Break-even revenue** = total opex / gross margin % (all opex treated as fixed - a simplification).
-- **ZBB:** staffing = max(minimum floor, revenue / revenue-per-FTE) x cost per FTE; utilities = sq. ft. x benchmark; other opex = % of revenue. Rent is contractual, so it appears as the gap above the 18% rent-to-revenue cap.
+- **ZBB packages:** each store's staffing, utilities and other opex is split into three packages: *Minimum* (80% of the driver-based cost, must-have), *Standard* (the rest of the driver-based cost, should-have) and *Legacy* (last year's spend above the driver-based level, nice-to-have). Packages are ranked by score = tier weight x line factor x the store's sales-per-sq-ft index, then funded in rank order until the envelope (a percentage of last year's controllable spend, chosen by dropdown) runs out. Funding stops at the cut line. Weights and factors are illustrative inputs on the Assumptions sheet.
+- **ZBB drivers:** staffing = max(minimum floor, revenue / revenue-per-FTE) x cost per FTE; utilities = sq. ft. x benchmark; other opex = % of revenue. Rent is contractual, so it appears as the gap above the 18% rent-to-revenue cap.
 - **CAPEX:** incremental EBITDA = incremental revenue x (gross margin - variable opex %); 5-year NPV at 12%, flat cash flows, no terminal value. Projects ranked by NPV/CAPEX within a INR 500 lakh budget. Stores flagged Corrective action are held until their economics are fixed.
 
 ## Findings (synthetic data, INR lakh)
@@ -46,6 +49,8 @@ Chain: revenue 9,700, EBITDA 1,222.5 (12.6% margin). Seven stores are healthy; t
 - **Surat Mall (rent-heavy, growing):** revenue is growing (+5.8%), so this is a cost-structure problem: rent 20.5% of revenue. Renegotiate (gap 18.6) plus ZBB savings of 62 lifts EBITDA to about 79 (10.8%).
 
 Combined, the three stores move from EBITDA of about -152 to about +161 if all levers are delivered.
+
+**ZBB (90% envelope):** last year's controllable spend is 1,690. A traditional "last year + 5%" budget would fund 1,774.5. The zero-based budget funds 1,516.5, with 9 packages below the cut line, all of them legacy spend (above the driver-based level) at Thane Mall (3), Nagpur Mall (3), Surat Mall (2) and SG Highway (1). Healthy stores keep their full budget. At an 80% envelope, 30 packages fall below the cut line and the cut line moves up. The incremental budget funds the same stores at last year's level plus 5% regardless of need.
 
 **CAPEX:** with a 500 budget, four projects are approved (Phoenix Mall, Andheri High Street, Indiranagar, Banjara Hills; 460 total, NPV about 103). Three proposals are held (Thane, Nagpur, Surat) until their economics are fixed, and three are rejected on negative NPV (Pune Central, Delhi CP, SG Highway).
 
@@ -80,6 +85,7 @@ Sources: [NSE filing - FY26 consolidated results](https://nsearchives.nseindia.c
 
 ## Limitations
 - Synthetic data and illustrative benchmarks - replace both with the chain's own.
+- ZBB package weights, line factors and the 80% minimum level are illustrative judgement calls, not benchmarks.
 - ZBB uplift is a ceiling, not a forecast; delivery needs lease and HR realities.
 - Fixed-cost break-even, flat CAPEX cash flows, no terminal value or working capital.
 
