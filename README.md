@@ -59,9 +59,24 @@ A sanity check, not a calibration. Vishal Mega Mart is a listed, apparel-led val
 | Revenue mix (H1 FY27) | Apparel 44.1%, general merchandise 28.4%, FMCG 27.3% | Not modelled by category |
 | Network | 844 stores across 582 cities, including 16 small-format stores | 10 stores |
 
-Caveats: figures come from press and results-aggregator summaries of the company's results, not the filings themselves; verify against the filings before relying on them. EBITDA definitions differ between companies (Vishal reports an operating EBITDA that excludes lease accounting effects), and this toolkit's EBITDA is a simple revenue-less-costs figure. The thresholds on the Assumptions sheet (10% margin, 18% rent cap, INR 20,000 per sq. ft.) remain illustrative; no rent-to-revenue benchmark was found.
+**Cost structure and productivity (FY26 consolidated filing, my arithmetic)**
 
-Sources: [Lakshmishree - Vishal Mega Mart Q2 results](https://lakshmishree.com/news/vishal-mega-mart-q2-results/), [Investywise - Q2 FY27 results](https://www.investywise.com/vishal-mega-mart-limited-unaudited-financial-results-for-q2fy27-and-h1fy27/), [Sovrenn - results and call summary](https://www.sovrenn.com/financial-results/vishal-mega-mart).
+| Line | Vishal FY26 | As % of revenue | Toolkit's synthetic chain |
+|---|---|---|---|
+| Revenue from operations | INR 12,906 crore | 100% | INR 9,700 lakh |
+| Employee cost | INR 728 crore | 5.6% | Salaries 9.5% |
+| Other expenses | INR 1,056 crore | 8.2% | Other opex 5.1% + utilities 2.9% |
+| Depreciation | INR 673 crore | 5.2% | Not modelled |
+| Sales per sq. ft. (Q2 FY27 annualised, closing 1.41 crore sq. ft.) | about INR 9,600 | n/a | INR 25,130 chain average |
+
+Takeaways:
+- **Rent is not disclosed as a separate line.** Under Ind AS 116 lease cost moves into depreciation and finance cost, so a sourced rent-to-revenue benchmark could not be found for Vishal. The 18% rent cap stays an illustrative assumption.
+- **The INR 20,000 sales per sq. ft. floor is not comparable to Vishal.** It is a large-box value retailer with much lower sales density than the synthetic mall and high-street stores, which behave more like specialty apparel. Peers differ widely, so set the floor by format, not by one chain.
+- **Cost ratios differ by format.** Vishal's employee cost (5.6%) is well below the synthetic chain's salary share (9.5%), consistent with a high-volume, low-service model. Treat the ZBB staffing and utilities drivers as format-specific assumptions.
+
+Caveats: the revenue, expense and area figures come from the company's exchange filing and earnings call; the margin and growth figures in the first table come from press and results-aggregator summaries and should be checked against the filings. Sales per sq. ft. uses closing area and a festive-shifted quarter, so it is approximate. EBITDA definitions differ between companies (Vishal reports an operating EBITDA that excludes lease accounting effects), and this toolkit's EBITDA is a simple revenue-less-costs figure. The thresholds on the Assumptions sheet (10% margin, 18% rent cap, INR 20,000 per sq. ft.) remain illustrative.
+
+Sources: [NSE filing - FY26 consolidated results](https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_157471_14052026140737_iXBRL_WEB.html), [Q2 FY27 earnings call transcript](https://stockanalysis.com/quote/nse/VMM/transcripts/713658-q2-26-27/), [Lakshmishree - Q2 results](https://lakshmishree.com/news/vishal-mega-mart-q2-results/), [Investywise - Q2 FY27 results](https://www.investywise.com/vishal-mega-mart-limited-unaudited-financial-results-for-q2fy27-and-h1fy27/), [Sovrenn - results and call summary](https://www.sovrenn.com/financial-results/vishal-mega-mart).
 
 ## Limitations
 - Synthetic data and illustrative benchmarks - replace both with the chain's own.
