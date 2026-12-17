@@ -49,6 +49,20 @@ Combined, the three stores move from EBITDA of about -152 to about +161 if all l
 
 **CAPEX:** with a 500 budget, four projects are approved (Phoenix Mall, Andheri High Street, Indiranagar, Banjara Hills; 460 total, NPV about 103). Three proposals are held (Thane, Nagpur, Surat) until their economics are fixed, and three are rejected on negative NPV (Pune Central, Delhi CP, SG Highway).
 
+## Benchmark context: Vishal Mega Mart (Q2 FY27)
+A sanity check, not a calibration. Vishal Mega Mart is a listed, apparel-led value retailer, the closest public comparable to the store mix modelled here.
+
+| Metric | Vishal Mega Mart, Q2 FY27 (Jul-Sep 2026) | Toolkit's synthetic chain, FY26 |
+|---|---|---|
+| EBITDA margin | 12.1% (down from about 13.2% a year earlier) | 12.6% |
+| Revenue growth YoY | 14.0% total; same-store sales growth 5.4% (about 9% adjusted for the festival-calendar shift) | 8.1% |
+| Revenue mix (H1 FY27) | Apparel 44.1%, general merchandise 28.4%, FMCG 27.3% | Not modelled by category |
+| Network | 844 stores across 582 cities, including 16 small-format stores | 10 stores |
+
+Caveats: figures come from press and results-aggregator summaries of the company's results, not the filings themselves; verify against the filings before relying on them. EBITDA definitions differ between companies (Vishal reports an operating EBITDA that excludes lease accounting effects), and this toolkit's EBITDA is a simple revenue-less-costs figure. The thresholds on the Assumptions sheet (10% margin, 18% rent cap, INR 20,000 per sq. ft.) remain illustrative; no rent-to-revenue benchmark was found.
+
+Sources: [Lakshmishree - Vishal Mega Mart Q2 results](https://lakshmishree.com/news/vishal-mega-mart-q2-results/), [Investywise - Q2 FY27 results](https://www.investywise.com/vishal-mega-mart-limited-unaudited-financial-results-for-q2fy27-and-h1fy27/), [Sovrenn - results and call summary](https://www.sovrenn.com/financial-results/vishal-mega-mart).
+
 ## Limitations
 - Synthetic data and illustrative benchmarks - replace both with the chain's own.
 - ZBB uplift is a ceiling, not a forecast; delivery needs lease and HR realities.
