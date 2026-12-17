@@ -1,0 +1,60 @@
+# Retail Finance Intelligence Toolkit
+
+**Download:** [Retail-Finance-Intelligence-Toolkit.xlsx](Retail-Finance-Intelligence-Toolkit.xlsx)
+
+An Excel toolkit that turns store-level financials into management decisions for multi-store retail chains (5-50 stores): which stores make money, which are over-rented, where to cut cost, and where the next rupee of CAPEX should go.
+
+> **All data is synthetic.** The 10 stores are fictional and invented for this project. No real company's confidential or identifiable data is used. Benchmarks are illustrative assumptions, not industry standards.
+
+## The problem
+A retailer with 20 stores usually cannot answer quickly:
+1. Which stores are actually profitable?
+2. Which stores carry rent that revenue cannot support?
+3. Which stores earn the most per sq. ft.?
+4. What revenue does each store need to break even?
+5. Where should the next CAPEX go?
+6. Which stores need corrective action?
+
+## What is in the workbook ([Retail-Finance-Intelligence-Toolkit.xlsx](Retail-Finance-Intelligence-Toolkit.xlsx))
+| Tab | What it does |
+|---|---|
+| Dashboard | KPIs with Mall/High Street filter, ranked scorecard, store drill-down with auto-generated recommended action, 3 charts |
+| Data | Synthetic FY26 inputs: revenue, COGS, rent, salaries, utilities, other opex, area |
+| Assumptions | Every threshold and benchmark in one place |
+| Calcs | Gross margin, EBITDA, rent/revenue, sales/sq. ft., break-even, margin of safety, flags |
+| ZBB | Zero-based rebuild of controllable costs from drivers; rent renegotiation gap |
+| CAPEX | NPV, payback, profitability index; budget-constrained approve / defer / hold |
+
+## Method
+- **Status rule:** four flags per store: EBITDA margin < 10%, rent/revenue > 18%, sales/sq. ft. < INR 20,000, revenue growth < 0%. Three or more flags = Corrective action, 1-2 = Watch, none = Healthy.
+- **Break-even revenue** = total opex / gross margin % (all opex treated as fixed - a simplification).
+- **ZBB:** staffing = max(minimum floor, revenue / revenue-per-FTE) x cost per FTE; utilities = sq. ft. x benchmark; other opex = % of revenue. Rent is contractual, so it appears as the gap above the 18% rent-to-revenue cap.
+- **CAPEX:** incremental EBITDA = incremental revenue x (gross margin - variable opex %); 5-year NPV at 12%, flat cash flows, no terminal value. Projects ranked by NPV/CAPEX within a INR 500 lakh budget. Stores flagged Corrective action are held until their economics are fixed.
+
+## Findings (synthetic data, INR lakh)
+Chain: revenue 9,700, EBITDA 1,222.5 (12.6% margin). Seven stores are healthy; three need corrective action.
+
+| Store | EBITDA | Margin | Rent / revenue | Sales / sq. ft. | Revenue vs break-even |
+|---|---|---|---|---|---|
+| Thane Mall | -138.0 | -22.3% | 33.9% | INR 11,923 | 620 vs 937 |
+| Nagpur Mall | -12.0 | -2.2% | 17.6% | INR 12,857 | 540 vs 568 |
+| Surat Mall | -2.0 | -0.3% | 20.5% | INR 18,250 | 730 vs 735 |
+
+**Recommended actions**
+- **Thane Mall (rent + productivity problem):** rent is a third of revenue on a 5,200 sq. ft. box. Renegotiate rent toward the 18% cap (gap: 98.4) or negotiate a downsize/exit; rebuild staffing from 105 to about 59 (14 FTE floor). Combined uplift about 184, taking EBITDA to roughly 46 (7.5%). If rent cannot be cut, closure should be evaluated.
+- **Nagpur Mall (low productivity, shrinking):** rent is fine, but sales per sq. ft. is the lowest after Thane and revenue fell 6.9%. Fix other opex (42 actual vs about 22 benchmark), staffing and utilities (uplift about 48) and diagnose footfall/conversion before any further investment.
+- **Surat Mall (rent-heavy, growing):** revenue is growing (+5.8%), so this is a cost-structure problem: rent 20.5% of revenue. Renegotiate (gap 18.6) plus ZBB savings of 62 lifts EBITDA to about 79 (10.8%).
+
+Combined, the three stores move from EBITDA of about -152 to about +161 if all levers are delivered.
+
+**CAPEX:** with a 500 budget, four projects are approved (Phoenix Mall, Andheri High Street, Indiranagar, Banjara Hills; 460 total, NPV about 103). Three proposals are held (Thane, Nagpur, Surat) until their economics are fixed, and three are rejected on negative NPV (Pune Central, Delhi CP, SG Highway).
+
+## Limitations
+- Synthetic data and illustrative benchmarks - replace both with the chain's own.
+- ZBB uplift is a ceiling, not a forecast; delivery needs lease and HR realities.
+- Fixed-cost break-even, flat CAPEX cash flows, no terminal value or working capital.
+
+## Use it on your own data
+Overwrite the blue cells on `Data` (rows 6-15), the CAPEX project inputs, and the yellow cells on `Assumptions`. Everything else recalculates.
+
+*Built by Aniket Borse. Feedback welcome.*
